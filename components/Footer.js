@@ -111,6 +111,16 @@ export default function Footer() {
           <p>
             <Link href="/accessibility">Accessibility</Link>
           </p>
+          <p>
+            Website developed by{' '}
+            <a
+              href="https://www.nvdigitalconsulting.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              nvdigitalconsulting
+            </a>
+          </p>
         </div>
       </footer>
     );
